@@ -1,4 +1,4 @@
-# Aegis
+# aegis-safe
 
 **Multimodal biological origin attribution.**
 
