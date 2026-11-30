@@ -10,7 +10,7 @@ A proposed Python package for comparing biological samples against documented re
 
 ## Overview
 
-Aegis aims to help human analysts assess where a biological sample could have originated. Given measured evidence and a reference collection with documented source labels, the intended package would rank plausible sources, explain the supporting evidence, and leave cases unresolved when the measurements cannot distinguish them.
+aegis-safe aims to help human analysts assess where a biological sample could have originated. Given measured evidence and a reference collection with documented source labels, the intended package would rank plausible sources, explain the supporting evidence, and leave cases unresolved when the measurements cannot distinguish them.
 
 The central research question is whether combining independently measured evidence improves attribution beyond strong single-modality and conventional integration methods—particularly when measurements are incomplete or the true source is absent from the reference collection.
 
